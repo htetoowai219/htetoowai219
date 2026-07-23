@@ -20,7 +20,7 @@ A university student, coding my way through projects and assignments.
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&theme=github-dark" height="160" />
+  <img src="https://streak-stats.demolab.com?user=htetoowai219&hide_border=true&theme=github-dark" height="160" />
 </p>
 
 ## 🌐 Connect
