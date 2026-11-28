@@ -19,7 +19,7 @@
 | :--- | :--- | :--- |
 | **[CineMatrix](https://github.com/htetoowai219/cinematrix)** | Dockerized cinema ticketing and seat-booking platform with RBAC and Redis background workers for seat reconciliation. | TypeScript, React, Express, MongoDB, Redis, Docker |
 | **[Open-Voxel](https://github.com/htetoowai219/open-voxel)** | Local-first 3D voxel studio where coding agents author rigged TypeScript units and export 2D sprite sheets. | TypeScript, React, Three.js, Vite, Tailwind |
-| **[DhammaMeditate](https://github.com/htetoowai219/dhammameditate)** | Offline, local-first Android timed audio and meditation queue app built around two-zone playback. | Android, Room, Media3 |
+| **[DhammaMeditate](https://github.com/htetoowai219/dhamma-meditate)** | Offline, local-first Android timed audio and meditation queue app built around two-zone playback. | Android, Room, Media3 |
 | **[Agent Skills](https://htetoowai.vercel.app/skills)** | Modular CLI workflow skills for scoping, architecture, full-stack wiring, and verification with AI coding agents. | Markdown, Agent Workflows |
 
 > **Currently building:** **[Saki](https://github.com/htetoowai219/saki)** — URL shortener and click-analytics REST API with JWT auth and Swagger docs *(NestJS, TypeScript, PostgreSQL, Prisma)*.
