@@ -1,31 +1,41 @@
-# Hi! I'm Htet Oo Wai 👋
+<div align="center">
 
-A university student, coding my way through projects and assignments.
+<img src="./assets/banner.gif" alt="Htet Oo Wai" width="640" />
 
-> Building projects, learning new technologies, and contributing whenever I can.
-
-## 💻 Tech
+<p><strong>Full-stack developer focused on backend architecture, containerized web platforms, and local-first tools.</strong></p>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,js,python,linux,git" />
+  <a href="https://htetoowai.vercel.app/skills"><img src="https://img.shields.io/badge/Skills_&_Work-111619?style=flat-square&logo=vercel&logoColor=5EE02E" alt="Skills & Work" /></a>
+  <a href="mailto:mghtetoowai@gmail.com"><img src="https://img.shields.io/badge/Email-111619?style=flat-square&logo=gmail&logoColor=5EE02E" alt="Email" /></a>
 </p>
 
-## 🎯 Interests
+</div>
 
-- 🌐 Full-Stack Development
-- 🔐 Cybersecurity
-- 🤖 AI & Machine Learning
-- 🐧 Linux & Open Source
+---
 
-## 📊 GitHub Stats
+## What I've Built
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=htetoowai219&hide_border=true&theme=github-dark" height="160" />
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[CineMatrix](https://github.com/htetoowai219/cinematrix)** | Dockerized cinema ticketing and seat-booking platform with RBAC and Redis background workers for seat reconciliation. | TypeScript, React, Express, MongoDB, Redis, Docker |
+| **[Open-Voxel](https://github.com/htetoowai219/open-voxel)** | Local-first 3D voxel studio where coding agents author rigged TypeScript units and export 2D sprite sheets. | TypeScript, React, Three.js, Vite, Tailwind |
+| **[DhammaMeditate](https://github.com/htetoowai219/dhammameditate)** | Offline, local-first Android timed audio and meditation queue app built around two-zone playback. | Android, Room, Media3 |
+| **[Agent Skills](https://htetoowai.vercel.app/skills)** | Modular CLI workflow skills for scoping, architecture, full-stack wiring, and verification with AI coding agents. | Markdown, Agent Workflows |
+
+> **Currently building:** **[Saki](https://github.com/htetoowai219/saki)** — URL shortener and click-analytics REST API with JWT auth and Swagger docs *(NestJS, TypeScript, PostgreSQL, Prisma)*.
+
+---
+
+## Tech Stack
+
+**Core**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nodejs,express,mongodb,redis,react,vite,tailwind,docker,linux,git&theme=dark" alt="Core Tech Stack" />
 </p>
 
-## 🌐 Connect
+**Exploring**
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/htetoowai219)
-[![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/mghtetoowai)
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/Psychological-Gur824)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mghtetoowai@gmail.com)
+<p>
+  <img src="https://skillicons.dev/icons?i=nestjs,postgres,prisma&theme=dark" alt="Currently Exploring" />
+</p>
